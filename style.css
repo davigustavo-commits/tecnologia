@@ -1,0 +1,32 @@
+    body {
+      background-color: #0f172a;/*cor do fundo*/
+      font-family: Arial, Helvetica, sans-serif; /*fonte do seu texto*/
+
+    }
+
+    h1 {
+       color: #00ffcc;/*cor do meu h1*/
+       text-align: center;/*Centralizar o texto*/
+       text-shadow: 0px 0px 10px #00ffcc;/*efeito neon*/
+    }
+
+    p{
+color: #e2e8f0;/*cor do texto*/
+font-size: 16px; /*tamanho da fonte*/
+text-align: justify; /*alinhando paragrafo*/
+width: 60%; /*largura do paragrafo*/
+margin: 20px auto;/*margens*/
+    }
+
+    img {
+height: auto; /*mantém prporção da imagem*/
+width: 35%; /*define largura*/
+max-width:  400px; /*limita tamanho máximo*/
+display: block; /*permite centralização*/
+margin: 20px auto; /*centraliza a imagem*/
+border-radius: 10px; /*bordas arredondadas*/
+
+    }
+
+  
+
